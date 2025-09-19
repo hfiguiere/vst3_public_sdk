@@ -38,6 +38,7 @@
 
 #include "../utility/uid.h"
 #include "pluginterfaces/base/ipluginbase.h"
+#include <cstdint>
 #include <utility>
 #include <vector>
 

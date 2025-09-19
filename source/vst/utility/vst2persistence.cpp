@@ -35,6 +35,7 @@
 
 #include "public.sdk/source/vst/utility/vst2persistence.h"
 #include "pluginterfaces/base/fplatform.h"
+#include <cstdint>
 #include <limits>
 
 //------------------------------------------------------------------------

@@ -38,6 +38,7 @@
 
 #include "optional.h"
 #include "pluginterfaces/base/funknown.h"
+#include <cstdint>
 #include <string>
 
 //------------------------------------------------------------------------

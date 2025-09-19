@@ -36,6 +36,7 @@
 #pragma once
 
 #include "public.sdk/source/vst/utility/optional.h"
+#include <cstdint>
 #include <algorithm>
 #include <array>
 #include <cctype>
